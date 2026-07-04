@@ -1,0 +1,338 @@
+:root {
+    --PrimaryColor: hsl(199, 100%, 33%);
+    --SecondaryColor: hsl(187, 85%, 43%);
+    --gradientColor: linear-gradient(to right, hsl(187, 85%, 43%));
+    --whiteColor: hsl(0, 0%, 100%);
+    --blackColor: hsl(201, 33%, 16%);
+    --textColor: hsl(240, 4%, 36%);
+    --WhiteColorDeam: hsl(0, 0%, 93%);
+    --greyColor: rgb(190, 10, 190);
+    --inputColor: rgb(239, 239, 239);
+    --bodyColor: rgb(240, 240, 246);
+    --cardBG: rgb(225, 225, 235);
+}
+
+.footer {
+    position: relative;
+    width: 100%;
+    min-height: 70vh;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+
+    .videoDiv {
+        position: absolute;
+        inset: 0;
+
+        video {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        &::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: rgba(10, 84, 107, 0.45);
+        }
+
+
+        &:hover {
+            content: '';
+            position: absolute;
+            background: rgba(10, 84, 107, 0.307);
+            top: 0;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            mix-blend-mode: multiply;
+        }
+    }
+
+    .secContent {
+        position: relative;
+        z-index: 2;
+        width: 100%;
+        padding: 2rem;
+        display: flex;
+        flex-direction: column;
+        row-gap: 2rem;
+
+
+        .contactDiv {
+            justify-content: space-between;
+            flex-direction: column;
+            gap: 1rem;
+
+            .text {
+                font-size: 13px;
+                font-weight: 400;
+                color: var(--whiteColor);
+
+            }
+
+            h1 {
+                color: var(--whiteColor);
+                font-size: 3.8rem;
+            }
+        }
+
+        .footerCard {
+            position: relative;
+            padding: 1rem 1rem 4rem;
+            gap: 3px;
+            border-radius: 2rem;
+            background: var(--bodyColor);
+            justify-content: center;
+            flex-direction: column;
+            align-items: center;
+            overflow: hidden;
+
+            .footerIntro {
+                flex-basis: 50%;
+                justify-content: center;
+                align-items: flex-start;
+                flex-direction: column;
+                row-gap: 0.5rem;
+
+                .logoDiv {
+                    .logo {
+                        color: var(--blackColor);
+                        font-weight: 600;
+
+                        .icon {
+                            font-size: 25px;
+                            color: var(--PrimaryColor);
+                            margin-right: 10px;
+                        }
+                    }
+                }
+
+                .footerParagraph {
+                    font-size: 2rem;
+                    color: var(--textColor);
+
+                }
+
+                .footerSocial {
+                    column-gap: .5rem;
+
+                    .icon {
+                        color: var(--blackColor);
+                        font-size: 20px;
+                    }
+
+                    &:hover {
+                        color: var(--PrimaryColor);
+                    }
+                }
+            }
+
+            .footerLinks {
+                flex-basis: 50%;
+                width: 100%;
+                gap: 1rem;
+                grid-template-columns: repeat(2, 1fr);
+                justify-content: space-between;
+
+                .linkGroup {
+                    .groupTitle {
+                        display: block;
+                        font-weight: 600;
+                        color: var(--blackColor);
+                        margin-bottom: 0.5rem;
+                    }
+
+                    .footerList {
+                        font-size: 15px;
+                        color: var(--textColor);
+                        transition: 0.3s ease-in-out;
+
+                        .icon {
+                            font-size: 15px;
+                            color: var(--PrimaryColor);
+
+                            &:hover {
+                                color: var(--PrimaryColor);
+                                transform: translateX(7px);
+
+                                .icon {
+                                    color: var(--SecondaryColor);
+                                }
+                            }
+
+                        }
+                    }
+                }
+            }
+
+        }
+
+        .inputDiv {
+            width: 100%;
+            gap: 1rem;
+            flex-direction: column;
+
+            input {
+                width: 100%;
+                padding: 0.5rem 0.6rem;
+                border-radius: 3rem;
+                border: 1px solid var(--whiteColor);
+                outline: none;
+                background: transparent;
+                color: var(--whiteColor);
+
+                &::placeholder {
+                    color: var(--whiteColor);
+                    opacity: 0.5;
+                }
+            }
+
+
+            .btn {
+                width: 100%;
+                justify-content: center;
+                color: var(--whiteColor);
+                font-weight: 500;
+                gap: 0.5rem;
+
+                .icon {
+                    font-size: 10px;
+                }
+            }
+
+            .footerParagraph {}
+
+            .footerSocial {}
+
+            .footerLinks {}
+
+            .footerDiv {
+                flex-direction: column;
+                position: absolute;
+                bottom: 0;
+                left: 0;
+                right: 0;
+                background: var(--SecondaryColor);
+                padding: 0.5rem 2rem;
+
+                small {
+                    font-size: 10px;
+                    color: var(--whiteColor);
+                }
+            }
+        }
+
+    }
+}
+
+@media screen and (min-width: 500px) {
+    .footer {
+        .secContent {
+            .footerCard {
+                .footerLinks {
+                    padding-bottom: 1rem;
+                    grid-template-columns: repeat(3, 1fr);
+                }
+
+                .footerDiv {
+                    justify-content: space-between;
+                    flex-direction: row;
+
+                    small {
+                        font-size: 14px;
+                        color: var(--whiteColor);
+                    }
+                }
+            }
+        }
+    }
+}
+
+
+@media screen and (min-width: 660px) {
+    .footer {
+        .secContent {
+            .contactDiv {
+                flex-direction: row;
+                justify-content: space-between;
+
+                .inputDiv {
+                    width: max-content;
+                    flex-direction: row;
+                    justify-content: flex-start;
+
+                    input {
+                        width: 60%;
+
+                    }
+
+                    .btn {
+                        width: max-content;
+                    }
+                }
+            }
+        }
+    }
+}
+
+
+@media screen and (min-width: 840px) {
+    .footer {
+
+        padding: 5rem;
+
+        .secContent {
+            .footerCard {
+                flex-direction: row;
+
+                .footerLinks {
+                    padding-bottom: 1rem;
+                    grid-template-columns: repeat(3, 1fr);
+                }
+            }
+        }
+    }
+}
+
+@media screen and (min-width: 1024px) {
+    .footer {
+        .secContent {
+            .footerCard {
+                padding: 3rem 1rem;
+
+                .footerIntro {
+                    .footerParagraph {
+                        font-size: 15px;
+                        color: var(--textColor);
+                    }
+
+                    .footerSocial {
+                        column-gap: 0.5rem;
+                    }
+
+                    .icon {
+                        color: var(--textColor);
+                        font-size: 25px;
+
+                        &:hover {
+                            color: var(--PrimaryColor);
+                        }
+                    }
+                }
+            }
+
+            .footerLinks {
+                .linkGroup {
+                    .footerList {
+                        font-size: 1rem;
+                        padding: 5px 0;
+                    }
+                }
+            }
+        }
+    }
+}
