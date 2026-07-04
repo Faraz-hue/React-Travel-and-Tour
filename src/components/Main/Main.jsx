@@ -113,7 +113,8 @@ const Main = () => {
     return (
         <section className="main section container">
             <div className="secTitle">
-                <h3 data-aos='fade-right' className="title">Most Visited Destinations</h3>
+                <h3 data-aos='fade-right'
+                    className="title">Most Visited Destinations</h3>
             </div>
 
             <div className="secContent grid">
@@ -137,7 +138,7 @@ const Main = () => {
                                 <div className="grade">
                                     <span>
                                         {grade.join(" • ")}
-                                        <small> +1</small>
+                                        <small>+1</small>
                                     </span>
                                 </div>
 
@@ -152,7 +153,8 @@ const Main = () => {
 
                             <button className="btn flex">
                                 DETAILS
-                                <HiOutlineClipboardCheck className="icon" />
+                                <HiOutlineClipboardCheck
+                                    className="icon" />
                             </button>
                         </div>
                     </div>
